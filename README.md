@@ -111,8 +111,12 @@ motto:   Good software isn't just written — it's engineered.
 </p>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=santhoshse7en&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshse7en&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+  <a href="https://github.com/santhoshse7en">
+    <img height="165em" src="https://github-readme-stats.vercel.app/api?username=santhoshse7en&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=1800" alt="santhoshse7en's GitHub stats" />
+  </a>
+  <a href="https://github.com/santhoshse7en">
+    <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshse7en&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800" alt="Top languages" />
+  </a>
 </p>
 
 <p align="center">
