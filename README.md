@@ -2,6 +2,10 @@
 
 > Backend Engineer building reliable software for financial technology.
 
+<p align="center">
+  <img src="assets/banner.png" alt="Banner" width="100%">
+</p>
+
 I'm passionate about building scalable backend systems, developer tools,
 and financial infrastructure. I enjoy solving complex engineering problems
 through clean architecture, automation, and thoughtful system design.
