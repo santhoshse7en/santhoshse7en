@@ -1,93 +1,171 @@
-# Hi, I'm M Santhosh Kumar 👋
-
-> Backend Engineer building reliable software for financial technology.
+<h1 align="center">
+  M Santhosh Kumar
+</h1>
 
 <p align="center">
-  <img src="assets/banner.png" alt="Banner" width="100%">
+  <b>Backend Engineer • Python Developer • FinTech</b>
 </p>
 
-I'm passionate about building scalable backend systems, developer tools,
-and financial infrastructure. I enjoy solving complex engineering problems
-through clean architecture, automation, and thoughtful system design.
-
----
-
-## Currently
-
-- 🏦 Building scalable financial APIs
-- 🐍 Developing high-performance Python services
-- ⚙️ Designing backend platforms & distributed systems
-- 📦 Building open-source developer tools
-- 📱 Building Android applications
-
----
-
-## Tech Stack
-
-```text
-Languages
-├── Python
-├── JavaScript
-└── SQL
-
-Backend
-├── FastAPI
-├── GraphQL
-├── REST APIs
-└── Node.js
-
-Databases
-├── PostgreSQL
-├── MySQL
-└── Redis
-
-Cloud
-├── AWS
-├── Docker
-└── Linux
-```
-
----
-
-## Engineering Principles
-
-```text
-✓ Reliability over complexity
-✓ Readability over cleverness
-✓ Simplicity over abstraction
-✓ Measure before optimizing
-✓ Automate repetitive work
-```
-
----
-
-## GitHub Stats
+<p align="center">
+Building reliable backend systems, scalable APIs and developer tools.
+</p>
 
 <p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=santhoshse7en&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshse7en&layout=compact&theme=github_dark&hide_border=true"
-  />
+  <img src="assets/banner.png" width="100%" />
 </p>
 
 ---
 
-## Connect
+## 👋 About Me
 
-- 💼 LinkedIn: https://linkedin.com/in/m-santhosh-kumar
-- 📧 Email: santhoshse7en@gmail.com
-- 🐙 GitHub: https://github.com/santhoshse7en
+I'm a backend engineer passionate about building software that is:
+
+- Reliable
+- Scalable
+- Maintainable
+- Developer Friendly
+
+My primary focus is designing systems that power financial technology,
+automation platforms, and modern backend services.
 
 ---
+
+## 🚀 What I'm Working On
+
+<table>
+<tr>
+<td width="50%">
+
+### Current Focus
+
+- 🏦 Financial APIs
+- 🐍 High-performance Python
+- ⚡ FastAPI
+- ☁️ Cloud Infrastructure
+- 📱 Android Apps
+
+</td>
+
+<td width="50%">
+
+### Interests
+
+- Distributed Systems
+- System Design
+- Clean Architecture
+- Developer Experience
+- Open Source
+
+</td>
+</tr>
+</table>
+
+---
+
+# 🛠 Tech Stack
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,nodejs,postgres,mysql,redis" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,docker,linux,aws" />
+</p>
+
+---
+
+# ⚙ Engineering Principles
+
+> Reliability > Complexity
+
+> Simplicity > Cleverness
+
+> Readability > Magic
+
+> Measure before Optimize
+
+> Automation First
+
+---
+
+# 📈 GitHub Analytics
+
+<p align="center">
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhoshse7en&theme=github_dark"/>
+
+</p>
+
+<p align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santhoshse7en&theme=github_dark"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=santhoshse7en&theme=github_dark"/>
+
+</p>
+
+<p align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=santhoshse7en&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=santhoshse7en&theme=github-dark&hide_border=true"/>
+
+</p>
+
+---
+
+# 🌱 Current Learning
+
+- System Design
+- Distributed Systems
+- Performance Optimization
+- Android Development
+- Cloud Architecture
+
+---
+
+# 🤝 Connect
+
+<p align="center">
+
+<a href="https://github.com/santhoshse7en">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/m-santhosh-kumar">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:santhoshse7en@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
 
 ```python
-while True:
-    learn()
-    build()
-    improve()
-    share()
+class BackendEngineer:
+
+    def __init__(self):
+        self.language = "Python"
+        self.domain = "FinTech"
+        self.goal = "Build reliable software"
+
+    def daily(self):
+        while True:
+            self.learn()
+            self.build()
+            self.improve()
+            self.share()
 ```
+
+*"Good software isn't just written. It's engineered."*
+
+</div>
