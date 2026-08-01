@@ -1,32 +1,45 @@
-<h1 align="center">
-  M Santhosh Kumar
-</h1>
+<!-- ======================= BANNER ======================= -->
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="M Santhosh Kumar — Backend Engineer" />
+</p>
+
+<h1 align="center">Hi 👋, I'm M Santhosh Kumar</h1>
 
 <p align="center">
-  <b>Backend Engineer • Python Developer • FinTech</b>
+  <b>Backend Engineer</b> &nbsp;•&nbsp; <b>Python Developer</b> &nbsp;•&nbsp; <b>FinTech</b>
 </p>
 
 <p align="center">
-Building reliable backend systems, scalable APIs and developer tools.
+  <i>Building reliable backend systems, scalable APIs, and developer tools.</i>
 </p>
 
+<!-- Typing animation header -->
 <p align="center">
-  <img src="assets/banner.png" width="100%" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Backend+Engineer+%7C+Python+Developer;Designing+scalable+FinTech+APIs;Reliability+%3E+Complexity;Automation+First" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Profile badges -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=santhoshse7en&label=Profile%20views&color=58A6FF&style=flat" alt="profile views" />
+  <img src="https://img.shields.io/github/followers/santhoshse7en?label=Followers&style=flat&color=58A6FF" alt="followers" />
 </p>
 
 ---
 
 ## 👋 About Me
 
-I'm a backend engineer passionate about building software that is:
+I'm a backend engineer passionate about building software that is **reliable**, **scalable**, **maintainable**, and **developer-friendly**.
 
-- Reliable
-- Scalable
-- Maintainable
-- Developer Friendly
+My primary focus is designing systems that power **financial technology**, **automation platforms**, and **modern backend services**.
 
-My primary focus is designing systems that power financial technology,
-automation platforms, and modern backend services.
+```yaml
+name:    M Santhosh Kumar
+role:    Backend Engineer
+focus:   FinTech · APIs · Automation
+motto:   Good software isn't just written — it's engineered.
+```
 
 ---
 
@@ -34,10 +47,9 @@ automation platforms, and modern backend services.
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Current Focus
-
+### 🎯 Current Focus
 - 🏦 Financial APIs
 - 🐍 High-performance Python
 - ⚡ FastAPI
@@ -45,11 +57,9 @@ automation platforms, and modern backend services.
 - 📱 Android Apps
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
-
-### Interests
-
+### 💡 Interests
 - Distributed Systems
 - System Design
 - Clean Architecture
@@ -62,88 +72,83 @@ automation platforms, and modern backend services.
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,nodejs,postgres,mysql,redis" />
-</p>
-
-### Backend
+**Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,docker,linux,aws" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,nodejs,postgres,mysql,redis" />
+</p>
+
+**Backend & Infra**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,docker,linux,aws,git,github" />
 </p>
 
 ---
 
-# ⚙ Engineering Principles
+## ⚙️ Engineering Principles
 
-> Reliability > Complexity
+<table>
+<tr><td>
 
-> Simplicity > Cleverness
+> 🧱 **Reliability** &gt; Complexity
+> ✨ **Simplicity** &gt; Cleverness
+> 📖 **Readability** &gt; Magic
+> 📏 **Measure** before Optimize
+> 🤖 **Automation** First
 
-> Readability > Magic
-
-> Measure before Optimize
-
-> Automation First
+</td></tr>
+</table>
 
 ---
 
-# 📈 GitHub Analytics
+## 📈 GitHub Analytics
 
 <p align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhoshse7en&theme=github_dark"/>
-
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=santhoshse7en&theme=github_dark" alt="profile summary" />
 </p>
 
 <p align="center">
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=santhoshse7en&theme=github_dark"/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=santhoshse7en&theme=github_dark"/>
-
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=santhoshse7en&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhoshse7en&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
 </p>
 
 <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=santhoshse7en&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=santhoshse7en&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=santhoshse7en&theme=github-dark&hide_border=true"/>
-
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=santhoshse7en&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
 </p>
 
 ---
 
-# 🌱 Current Learning
+## 🌱 Currently Learning
 
-- System Design
-- Distributed Systems
-- Performance Optimization
-- Android Development
-- Cloud Architecture
+<p>
+  <img src="https://img.shields.io/badge/System_Design-58A6FF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Distributed_Systems-1F6FEB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Performance_Optimization-238636?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Android_Development-3DDC84?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Cloud_Architecture-FF9900?style=for-the-badge" />
+</p>
 
 ---
 
-# 🤝 Connect
+## 🤝 Connect With Me
 
 <p align="center">
-
-<a href="https://github.com/santhoshse7en">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/m-santhosh-kumar">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:santhoshse7en@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
+  <a href="https://github.com/santhoshse7en">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/m-santhosh-kumar">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:santhoshse7en@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -152,11 +157,10 @@ automation platforms, and modern backend services.
 
 ```python
 class BackendEngineer:
-
     def __init__(self):
         self.language = "Python"
-        self.domain = "FinTech"
-        self.goal = "Build reliable software"
+        self.domain   = "FinTech"
+        self.goal     = "Build reliable software"
 
     def daily(self):
         while True:
@@ -166,6 +170,6 @@ class BackendEngineer:
             self.share()
 ```
 
-*"Good software isn't just written. It's engineered."*
+<sub>✨ <i>"Good software isn't just written. It's engineered."</i> ✨</sub>
 
 </div>
