@@ -6,66 +6,72 @@
   <a href="https://linkedin.com/in/m-santhosh-kumar"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:santhoshse7en@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://pypi.org/user/santhoshse7en/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI" /></a>
-  <a href="https://github.com/santhoshse7en?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/santhoshse7en?affiliations=OWNER&style=flat&label=Total%20Stars&color=F1C40F&logo=github" alt="Total stars" /></a>
+  <a href="https://www.npmjs.com/~santhoshse7en"><img src="https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white" alt="npm" /></a>
 </p>
+
+Backend engineer building fintech APIs by day and **open-source Python and developer tools** the rest of the time. The three tools below are on PyPI and npm, so each one installs with a single command.
 
 ---
 
-### About
+## 🛠️ Tools you can use today
 
-I'm a backend engineer focused on building **reliable, scalable, and maintainable** systems — primarily financial APIs, automation platforms, and developer tooling in Python.
+### 📰 [news-fetch](https://github.com/santhoshse7en/news-fetch): pull clean articles out of any news URL
 
-I care about clean architecture, measurable performance, and software that other engineers enjoy working with.
-
----
-
-### ⭐ Featured Project — [news-fetch](https://github.com/santhoshse7en/news-fetch)
-
-A Python news scraper and article extractor. Give it a URL and get back structured article data — **title, body text, authors, publish date, and lead image** — each with a confidence score. No API key required.
-
-- **Bulk scraping** with proxy support for high-volume workloads
-- **Automatic discovery** of articles via RSS feeds and sitemaps
-- **Confidence scoring** so downstream pipelines know what to trust
-
-<p>
-  <a href="https://pypi.org/project/news-fetch/"><img src="https://img.shields.io/pypi/v/news-fetch?color=3775A9&logo=pypi&logoColor=white" alt="PyPI version" /></a>
-  <a href="https://github.com/santhoshse7en/news-fetch/stargazers"><img src="https://img.shields.io/github/stars/santhoshse7en/news-fetch?style=flat&color=F1C40F" alt="stars" /></a>
-  <img src="https://img.shields.io/github/license/santhoshse7en/news-fetch?color=238636" alt="license" />
-</p>
+A maintained alternative to newspaper3k. Give it a URL and get back the title, text, Markdown, authors, date and lead image. Each field comes with a **confidence score**, so your pipeline knows what to trust. It also handles bulk scraping through proxies and finds articles from RSS feeds and sitemaps.
 
 ```bash
 pip install news-fetch
 ```
 
+```python
+from newsfetch import fetch
+
+article = fetch("https://www.thehindu.com/...")
+print(article.title, article.published_at)
+print(article.markdown)
+```
+
+<a href="https://pypi.org/project/news-fetch/"><img src="https://img.shields.io/pypi/v/news-fetch?color=3775A9&logo=pypi&logoColor=white" alt="PyPI version" /></a>
+<a href="https://pepy.tech/project/news-fetch"><img src="https://static.pepy.tech/badge/news-fetch/month" alt="Monthly downloads" /></a>
+
+### 🩻 [CodexRay](https://github.com/santhoshse7en/codexray): one health report for your whole Python repo
+
+Ruff, Bandit, Radon, Vulture, pip-audit and BasedPyright each check one thing. CodexRay runs them together, removes the duplicate findings, adds its own architecture and documentation checks, and gives you **one health score and a list of what to fix first**. Reports come out as terminal, HTML, Markdown, JSON or SARIF.
+
+```bash
+pip install py-codexray
+codexray analyze .
+```
+
+### 📡 [ProxyRank](https://github.com/santhoshse7en/proxy-rank): benchmark proxy providers on *your* target
+
+Sends real traffic through each proxy and breaks every request down by phase: DNS, TCP, TLS, time to first byte and download. Providers are ranked by stability first (success rate and P95/P99 latency), so one lucky fast request can't put a flaky provider on top. You can also export a report to send to your provider.
+
+```bash
+npx @santhoshse7en/proxy-rank
+```
+
 ---
 
-### Focus Areas
+## 📦 More projects
 
-| Currently Building | Interests | Learning |
-|---|---|---|
-| Financial APIs | Distributed Systems | System Design |
-| High-performance Python | Clean Architecture | Performance Optimization |
-| FastAPI services | Developer Experience | Cloud Architecture |
-| Cloud infrastructure | Open Source | Android Development |
-
----
-
-### Tech Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,nodejs,postgres,mysql,redis,docker,aws,linux,git,github" alt="tech stack" />
-</p>
+| Project | What it does |
+|---|---|
+| [ai-context-standard](https://github.com/santhoshse7en/ai-context-standard) | One version-controlled "project memory" that Claude, Cursor, Codex and other AI tools all share, plus the `aictx` CLI |
+| [context-engineering](https://github.com/santhoshse7en/context-engineering) | A vendor-neutral playbook for getting real work out of AI coding assistants |
+| [Cryptorix](https://github.com/santhoshse7en/cryptorix) | Python crypto toolkit: AES-GCM, Fernet, hybrid RSA, JWE, format-preserving encryption, AWS KMS |
+| [imdby](https://github.com/santhoshse7en/imdby) | Get IMDb movie, person, chart and review data in Python, no API key needed |
+| [cashflow-underwriting](https://github.com/santhoshse7en/cashflow-underwriting) | Turn a bank statement into an explainable cash-flow credit score |
+| [Developer Reflex](https://github.com/santhoshse7en/developer-reflex) | Practise incident debugging: investigate, form a hypothesis, commit under time pressure |
+| [Code Survival](https://github.com/santhoshse7en/code-survival) | A browser coding game: keep typing or lose your code |
+| [Aadhaar Validator](https://github.com/santhoshse7en/aadhaar-validator) | Check an Aadhaar number's format and Verhoeff checksum, entirely in your browser |
 
 ---
 
-### Engineering Principles
+## 🤝 Get involved
 
-- **Reliability** over complexity
-- **Simplicity** over cleverness
-- **Readability** over magic
-- **Measure** before optimizing
-- **Automate** everything repeatable
+- Found a bug or want a feature? Open an issue on the project.
+- Pull requests are welcome.
+- If one of these tools saves you time, a ⭐ helps other people find it.
 
----
-
-<p align="center"><i>Good software isn't just written — it's engineered.</i></p>
+<sub>Python · FastAPI · TypeScript · PostgreSQL · Redis · AWS · Docker</sub>
