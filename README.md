@@ -67,6 +67,12 @@ South Asian Cinema Intelligence covers box-office records, rankings of actors, d
 
 [Explore the site](https://santhoshse7en.github.io/saci/)
 
+### 🌌 [Cinematic Universe](https://cinematic-universe.com/): 1.4M+ films and TV shows as a 3D universe
+
+Fly through films and TV shows arranged by how alike they are. AI-powered similarity and clustering put related titles near each other, so you can discover connections you wouldn't find in a list.
+
+[Explore the universe](https://cinematic-universe.com/)
+
 ---
 
 ## 📦 More projects
