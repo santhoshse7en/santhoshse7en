@@ -53,6 +53,22 @@ npx @santhoshse7en/proxy-rank
 
 ---
 
+## 🚀 Apps and sites
+
+### 📱 [Pracely](https://github.com/santhoshse7en/pracely): every delivery in one place, for India
+
+An Android app that tracks packages from Indian couriers. Paste a tracking number, a link or a whole delivery message and it finds the courier for you. No account, no ads, no analytics, and your delivery history stays on your phone.
+
+[Google Play](https://play.google.com/store/apps/details?id=com.pracely.android) · [Website](https://santhoshse7en.github.io/pracely-pages/)
+
+### 🎬 [SACI](https://github.com/santhoshse7en/saci): the numbers behind Indian cinema
+
+South Asian Cinema Intelligence covers box-office records, rankings of actors, directors and studios, and a film catalogue reaching back to the 1910s. Every figure is either traced to a source or marked as reported.
+
+[Explore the site](https://santhoshse7en.github.io/saci/)
+
+---
+
 ## 📦 More projects
 
 | Project | What it does |
@@ -61,10 +77,12 @@ npx @santhoshse7en/proxy-rank
 | [context-engineering](https://github.com/santhoshse7en/context-engineering) | A vendor-neutral playbook for getting real work out of AI coding assistants |
 | [Cryptorix](https://github.com/santhoshse7en/cryptorix) | Python crypto toolkit: AES-GCM, Fernet, hybrid RSA, JWE, format-preserving encryption, AWS KMS |
 | [imdby](https://github.com/santhoshse7en/imdby) | Get IMDb movie, person, chart and review data in Python, no API key needed |
+| [Story Forensics](https://github.com/santhoshse7en/story-forensics) | Find films that tell a similar story, and see the evidence (in development) |
 | [cashflow-underwriting](https://github.com/santhoshse7en/cashflow-underwriting) | Turn a bank statement into an explainable cash-flow credit score |
 | [Developer Reflex](https://github.com/santhoshse7en/developer-reflex) | Practise incident debugging: investigate, form a hypothesis, commit under time pressure |
-| [Code Survival](https://github.com/santhoshse7en/code-survival) | A browser coding game: keep typing or lose your code |
-| [Aadhaar Validator](https://github.com/santhoshse7en/aadhaar-validator) | Check an Aadhaar number's format and Verhoeff checksum, entirely in your browser |
+| [Code Survival](https://github.com/santhoshse7en/code-survival) | A browser coding game: keep typing or lose your code ([play](https://santhoshse7en.github.io/code-survival/)) |
+| [Aadhaar Validator](https://github.com/santhoshse7en/aadhaar-validator) | Check an Aadhaar number's format and Verhoeff checksum, entirely in your browser ([try it](https://santhoshse7en.github.io/aadhaar-validator/)) |
+| [Interview Questions](https://github.com/santhoshse7en/Interview-Questions) | Interview prep for developer, QA, DevOps, infra, data science and analytics roles, in five difficulty tiers |
 
 ---
 
@@ -74,4 +92,4 @@ npx @santhoshse7en/proxy-rank
 - Pull requests are welcome.
 - If one of these tools saves you time, a ⭐ helps other people find it.
 
-<sub>Python · FastAPI · TypeScript · PostgreSQL · Redis · AWS · Docker</sub>
+<sub>Python · FastAPI · TypeScript · Kotlin · PostgreSQL · Redis · AWS · Docker</sub>
